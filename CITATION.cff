@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Credit: UK Flight Delay Index, derived from CAA punctuality statistics."
+type: dataset
+title: "UK flight delays and short-notice cancellations, monthly, January 2018 to September 2026"
+authors:
+  - name: "UK Flight Delay Index"
+    website: "https://flightdelayindex.com/"
+publisher:
+  name: "Elanvale Ltd"
+url: "https://flightdelayindex.com/data/"
+license: CC-BY-NC-4.0
+date-released: "2026-12-06"
+version: "2026-09"
