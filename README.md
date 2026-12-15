@@ -1,5 +1,7 @@
 # UK flight delays and short-notice cancellations, monthly, January 2018 to September 2026
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=uk-airport-delays)
+
 Monthly delay and cancellation figures for UK reporting airports (25 in September 2026), derived from the punctuality statistics of the UK Civil Aviation Authority (CAA). Files cover the UK total, airports, airlines, brands, countries, destinations, routes, and airline by airport.
 
 Each row gives one direction (arrival or departure), one month and one metric, with its numerator and denominator. The CAA publishes rounded percentages. We rebuild the flight counts behind them and give a lower and an upper bound where rounding leaves more than one answer. Groups of fewer than 20 flights are withheld.
